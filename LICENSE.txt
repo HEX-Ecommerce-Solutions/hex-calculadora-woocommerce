@@ -1,0 +1,25 @@
+HEX Calculadora — Licença de uso proprietária
+
+Copyright (c) 2026 HEX Ecommerce Solutions. Todos os direitos reservados.
+
+Este software é licenciado, não vendido. A HEX Ecommerce Solutions concede à
+loja licenciada o direito não exclusivo de instalar e utilizar este plugin em
+seus próprios sites, pelo prazo contratado.
+
+É permitido:
+- instalar o plugin nos sites da loja licenciada;
+- alterar o código para uso próprio da loja licenciada.
+
+É proibido, sem autorização escrita da HEX Ecommerce Solutions:
+- redistribuir, sublicenciar, vender ou ceder este plugin, no todo ou em parte;
+- publicar o código-fonte em repositório público;
+- remover ou alterar este aviso de licença.
+
+O suporte técnico é prestado pelo prazo de 12 meses contados da aquisição,
+salvo condição diversa em contrato.
+
+O software é fornecido "no estado em que se encontra", sem garantia de
+adequação a finalidade específica. A responsabilidade da HEX Ecommerce
+Solutions limita-se ao valor pago pelo licenciamento.
+
+Contato: contato@hexcommerce.com.br
